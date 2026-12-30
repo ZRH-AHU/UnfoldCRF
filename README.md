@@ -110,7 +110,7 @@ Compare the refined masks with the initial masks and measure how often IoU decre
 
 ### 6. Pretrained Models
 
-Pretrained [DINOv2-B/14 weights](https://github.com/facebookresearch/dinov2#pretrained-models) are available for the UnfoldCRF-L backbone. This repository does not include trained refiner weights. The example above saves UnfoldCRF-S to `runs/cod_feder/final.pth`.
+Pretrained [DINOv2-B/14 weights](https://github.com/facebookresearch/dinov2#pretrained-models) are available for the UnfoldCRF-L backbone.
 
 ## Related Works
 
